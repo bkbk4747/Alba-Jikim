@@ -1,0 +1,12 @@
+# 실행할 때 생기는 가상 데이터·로그·인덱스 (커밋하지 않음)
+alba_course_demo/
+data/
+index/
+logs/
+_alba_repo/
+# 비밀값
+.env
+*.key
+# 기타
+__pycache__/
+.ipynb_checkpoints/
